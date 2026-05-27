@@ -1,0 +1,62 @@
+*{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 600px;
+    justify-self: center;
+}
+
+h1{
+    text-align: center;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+/* Link Tags */
+.HTMLpara1 a{
+    color: black;
+}
+.HTMLpara2 a{
+    color: black;
+}
+.HTMLpara3 a{
+    color: black;
+}
+.HTMLpara4 a{
+    color: black;
+}
+.HTMLpara5 a{
+    color: black;
+}
+.HTMLpara6 a{
+    color: black;
+}
+
+
+/* HTMLParas */
+.HTMLpara1{
+    background-color: aqua;
+    padding: 20px;
+}
+.HTMLpara2{
+    background-color: aquamarine;
+    padding: 20px;
+}
+.HTMLpara3{
+    background-color:azure;
+    padding: 20px;
+}
+.HTMLpara4{
+    background-color:beige;
+    padding: 20px;
+}
+.HTMLpara5{
+    background-color: antiquewhite;
+    padding: 20px;
+}
+.HTMLpara6{
+    background-color: blanchedalmond;
+    padding: 20px;
+}
